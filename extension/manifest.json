@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Clueso - Feedback Collector",
+  "version": "1.0.0",
+  "description": "Collect and manage user feedback from any website",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:3001/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+}
+

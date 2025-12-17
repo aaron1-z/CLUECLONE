@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clueso Feedback</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Clueso</h1>
+        <p class="subtitle">Feedback Collector</p>
+      </div>
+
+      <div id="auth-section" class="section">
+        <div class="form-group">
+          <label for="api-url">API URL</label>
+          <input
+            type="text"
+            id="api-url"
+            placeholder="http://localhost:3001/api"
+            value="http://localhost:3001/api"
+          />
+        </div>
+        <div class="form-group">
+          <label for="token">Auth Token</label>
+          <input type="password" id="token" placeholder="Enter your JWT token" />
+          <small>Get your token from the Clueso dashboard</small>
+        </div>
+        <button id="save-auth" class="btn btn-primary">Save & Connect</button>
+      </div>
+
+      <div id="main-section" class="section hidden">
+        <div class="status">
+          <span class="status-indicator active"></span>
+          <span>Connected</span>
+        </div>
+
+        <button id="collect-feedback" class="btn btn-primary btn-block">
+          Collect Feedback
+        </button>
+
+        <div class="divider"></div>
+
+        <div class="quick-stats">
+          <div class="stat">
+            <div class="stat-value" id="feedback-count">0</div>
+            <div class="stat-label">Feedback</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="error-message" class="error-message hidden"></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
+

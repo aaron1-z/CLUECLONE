@@ -1,0 +1,13 @@
+{
+  "name": "clueso-extension",
+  "version": "1.0.0",
+  "description": "Browser extension for Clueso feedback collection",
+  "scripts": {
+    "build": "tsc && node build.js",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+
